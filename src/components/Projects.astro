@@ -1,0 +1,148 @@
+---
+import GitHub from "./icons/GitHub.astro"
+import Link from "./icons/Link.astro"
+import LinkButton from "./LinkButton.astro"
+import HTML from "./icons/HTML.astro"
+import React from "./icons/React.astro"
+import ChakraUI from "./icons/ChrakraUI.astro"
+import CSS from "./icons/CSS.astro"
+import JS from "./icons/JS.astro"
+import NodeJS from "./icons/NodeJS.astro"
+import Express from "./icons/Express.astro"
+import MongoDB from "./icons/MongoDB.astro"
+
+const TAGS = {
+  HTML: {
+    name: "HTML",
+    class: "bg-[#003159] text-white",
+    icon: HTML,
+  },
+  REACT: {
+    name: "React",
+    class: "bg-[#003159] text-white",
+    icon: React,
+  },
+  CHAKRAUI: {
+    name: "Chrakra UI",
+    class: "bg-[#003159] text-white",
+    icon: ChakraUI,
+  },
+  CSS: {
+    name: "CSS",
+    class: "bg-[#003159] text-white",
+    icon: CSS,
+  },
+  JS: {
+    name: "JavaScript",
+    class: "bg-[#003159] text-white",
+    icon: JS,
+  },
+  NodeJS: {
+    name: "Node.js",
+    class: "bg-[#003159] text-white",
+    icon: NodeJS,
+  },
+  Express: {
+    name: "Express",
+    class: "bg-[#003159] text-white",
+    icon: Express,
+  },
+  MongoDB: {
+    name: "MongoDB",
+    class: "bg-[#003159] text-white",
+    icon: MongoDB,
+  },
+}
+const PROJECTS = [
+  {
+    title: "IEC - Web dedicada a la Iglesia Evangélica de Cabra",
+    description:
+      "Sitio web para la <span class='font-bold text-indigo-400'>Iglesia Evangélica de Cabra</span> (Córdoba). Incluye una sección de <span class='font-semibold text-green-400'>Series</span> para ver predicaciones clasificadas, <span class='font-semibold text-green-400'>contacto directo</span> y un <span class='font-semibold text-indigo-300'>panel de administración</span> seguro para editar o eliminar contenido desde el frontend. <br />Desarrollado con <span class='font-bold text-indigo-400'>ReactJS</span> y <span class='font-bold text-indigo-400'>ChakraUI</span> en el frontend, <span class='font-bold text-indigo-400'>Node.js</span> y <span class='font-bold text-indigo-400'>Express</span> en el backend, y <span class='font-bold text-green-400'>MongoDB</span> como base de datos.",
+    link: "https://project-13-frontend-alpha.vercel.app",
+    github: "https://github.com/VicRaii/Project_13_Frontend",
+    image: "/projects/IEC.png",
+    tags: [TAGS.HTML, TAGS.REACT, TAGS.CHAKRAUI, TAGS.NodeJS, TAGS.Express, TAGS.MongoDB],
+  },
+  {
+    title: "Harry Potter APP - Plataforma para fans de Harry Potter",
+    description:
+      "Aplicación web para <span class='font-bold text-indigo-400'>fans de Harry Potter</span>. Permite <span class='font-semibold text-green-400'>explorar personajes y casas</span>, e incluye un <span class='font-semibold text-indigo-300'>trivia interactivo</span> para auténticos PotterHeads.<br />Desarrollada con <span class='font-bold text-indigo-400'>HTML</span>, <span class='font-bold text-indigo-400'>CSS</span> y <span class='font-bold text-indigo-400'>ReactJS</span>.",
+    link: "https://project-11-12-hpapi-react-front.netlify.app",
+    github: "https://github.com/VicRaii/Project_11_12_HPApiReact.git",
+    image: "/projects/HPTrivia-Gallery.png",
+    tags: [TAGS.HTML, TAGS.CSS, TAGS.REACT],
+  },
+  {
+    title: "League of Legends - Web dedicada a los fans de LoL",
+    description:
+      "Web para <span class='font-bold text-indigo-400'>fans de League of Legends</span>. Permite <span class='font-semibold text-green-400'>explorar campeones</span>, marcar favoritos y <span class='font-semibold text-indigo-300'>crear, editar y eliminar</span> tus propios campeones.<br />Frontend en <span class='font-bold text-indigo-400'>HTML</span>, <span class='font-bold text-indigo-400'>CSS</span> y <span class='font-bold text-indigo-400'>JavaScript</span>. Backend con <span class='font-bold text-indigo-400'>Node.js</span>, <span class='font-bold text-indigo-400'>Express</span> y <span class='font-bold text-green-400'>MongoDB</span>.",
+    link: "https://project-11-12-hpapi-react-front.netlify.app",
+    github: "https://github.com/VicRaii/Proyecto-10-FullStack-Frontend.git",
+    image: "/projects/LoLAPPFusion.png",
+    tags: [TAGS.HTML, TAGS.CSS, TAGS.JS, TAGS.NodeJS, TAGS.Express, TAGS.MongoDB],
+  },
+  {
+    title: "GamesHub - Plataforma de videojuegos",
+    description:
+      "Plataforma web para <span class='font-bold text-indigo-400'>descubrir y explorar videojuegos populares</span>. Interfaz intuitiva y visualmente atractiva.<br />Desarrollada con <span class='font-bold text-indigo-400'>HTML</span>, <span class='font-bold text-indigo-400'>CSS</span> y <span class='font-bold text-indigo-400'>JavaScript</span>.",
+    link: "https://project5-gameshub.netlify.app",
+    github: "https://github.com/VicRaii/Proyecto-5-GamesHub.git",
+    image: "/projects/GamesHubFusion.png",
+    tags: [TAGS.HTML, TAGS.CSS, TAGS.JS],
+  },
+]
+---
+
+<div class="flex flex-col gap-y-16">
+  {
+    PROJECTS.map(({ image, title, description, tags, link, github }) => (
+    <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
+  <div class="w-full md:w-1/2">
+    <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
+      <img alt="Recién llegado vs 5 años en Nueva Zelanda" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
+    </div>
+  </div>
+
+  <div class="w-full md:w-1/2 md:max-w-lg">
+    <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100">
+      {title}
+    </h3>
+    <div class="flex flex-wrap mt-2">
+      <ul class="flex flex-row mb-2 gap-x-2">
+          {tags.map((tag) => (
+            <li>
+              <span
+                class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 `}
+              >
+                <tag.icon class="size-4" />
+                {tag.name}
+              </span>
+            </li>
+          ))}
+        </ul>
+
+      <div class="mt-2 text-gray-700 dark:text-gray-400" set:html={description}></div>
+      <footer class="flex items-end justify-start mt-4 gap-x-4">
+          {github && (
+            <LinkButton href={github}>
+              <GitHub class="size-6" />
+              Code
+              
+            </LinkButton>
+          )}
+          {link && (
+            <LinkButton href={link}>
+              <Link class="size-4" />
+              Preview
+            </LinkButton>
+          )}
+        </footer>
+    </div>
+  </div>
+</article>
+    ))
+  }
+</div>
+
+
+

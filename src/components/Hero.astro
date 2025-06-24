@@ -1,0 +1,47 @@
+---
+const personalImageAlt = "Víctor Ruiz"
+import Badge from "@/components/Badge.astro"
+import LinkedInIcon from "@/components/icons/LinkedIn.astro"
+import MailIcon from "@/components/icons/Mail.astro"
+import SocialPill from "@/components/SocialPill.astro"
+---
+
+<div class="max-w-xl">
+  <div class="flex gap-4 mb-4">
+    <img
+      class="rounded-full shadow-lg size-16"
+      src="/victorphoto.webp"
+      alt={personalImageAlt}
+    />
+    <a
+      href="https://www.linkedin.com/in/victor-manuel-ruiz-ponferrada"
+      target="_blank"
+      rel="noopener"
+      class="flex items-center transition md:justify-center md:hover:scale-105"
+    >
+      <Badge>Disponible para trabajar</Badge>
+    </a>
+  </div>
+  <h1
+    class="text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl dark:text-white"
+  >
+    Hey, soy Víctor
+  </h1>
+  <p
+    class="mt-6 text-xl text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-yellow-500 [&>strong]:font-semibold dark:text-gray-300"
+  >
+   <span class="font-bold text-indigo-400">Desarrollador Full-Stack en formación</span>, con gran motivación por integrarse en el mundo del desarrollo web.<br />
+  He completado un <span class="font-semibold text-indigo-300">bootcamp intensivo</span> desarrollando proyectos desde cero con tecnologías modernas, tanto en el <span class="font-semibold text-indigo-300">frontend</span> como en el <span class="font-semibold text-indigo-300">backend</span>.<br />
+  Me destaco por la <span class="font-semibold text-green-400">proactividad</span>, <span class="font-semibold text-green-400">capacidad de aprendizaje continuo</span> y <span class="font-semibold text-green-400">pasión por la programación</span>.
+  </p>
+  <nav class="flex flex-wrap gap-4 mt-8">
+    <SocialPill href="mailto:vimarupon@hotmail.com">
+      <MailIcon class="size-4" />
+      Contáctame
+    </SocialPill>
+    <SocialPill href="https://www.linkedin.com/in/victor-manuel-ruiz-ponferrada">
+      <LinkedInIcon class="size-4" />
+      LinkedIn
+    </SocialPill>
+  </nav>
+</div>
